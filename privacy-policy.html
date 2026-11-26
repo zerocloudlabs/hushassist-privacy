@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — HushAssist Minimal AI Launcher</title>
+  <style>
+    :root {
+      --paper: #F4F1E9;
+      --surface: #F9F8F4;
+      --ink: #262A27;
+      --muted: #626962;
+      --accent: #A94A32;
+      --rule: #D8D4C9;
+    }
+    body {
+      margin: 0;
+      padding: 32px 20px 64px;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      line-height: 1.65;
+    }
+    main {
+      max-width: 740px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--rule);
+      border-radius: 18px;
+      padding: 36px 32px;
+    }
+    .tag {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 {
+      margin: 8px 0 4px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+    .meta {
+      color: var(--muted);
+      font-size: 14px;
+      margin-bottom: 28px;
+    }
+    h2 {
+      font-size: 18px;
+      margin-top: 28px;
+      margin-bottom: 8px;
+      padding-top: 16px;
+      border-top: 1px solid var(--rule);
+    }
+    p, li { font-size: 15px; }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    .highlight {
+      background: var(--paper);
+      border-left: 3px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 8px;
+      margin: 18px 0;
+      font-weight: 500;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="tag">ZeroCloud Labs · Privacy Policy</div>
+    <h1>HushAssist Minimal AI Launcher</h1>
+    <div class="meta">Effective Date: November 26, 2026 · Package: <code>com.hushassist.launcher</code></div>
+
+    <div class="highlight">
+      Short version: Nothing leaves your phone. Your typed commands, voice recordings, notes, notifications, and contacts are processed 100% on your device. ZeroCloud Labs operates no cloud servers, collects no analytics, shows no ads, and requires no account.
+    </div>
+
+    <h2>1. Who We Are</h2>
+    <p>HushAssist Minimal AI Launcher is developed and published by <strong>ZeroCloud Labs</strong>. If you have any privacy questions, email us at <a href="mailto:support.zerocloudlabs@gmail.com">support.zerocloudlabs@gmail.com</a>.</p>
+
+    <h2>2. Data We Do NOT Collect</h2>
+    <ul>
+      <li><strong>No account or sign-in:</strong> You never create an account with ZeroCloud Labs.</li>
+      <li><strong>No cloud AI processing:</strong> Both our plain-English command model and offline speech-to-text voice model run locally on your device's processor.</li>
+      <li><strong>No analytics, tracking, or ads:</strong> HushAssist includes zero third-party advertising SDKs, crash trackers, or behavioral analytics.</li>
+      <li><strong>No personal data uploads:</strong> Your notes, command history, installed app list, contacts, notifications, and audio recordings never leave your device.</li>
+    </ul>
+
+    <h2>3. Optional Permissions &amp; How They Are Used</h2>
+    <p>HushAssist asks for optional permissions only when you choose to use the feature that needs them:</p>
+    <ul>
+      <li><strong>Microphone (<code>RECORD_AUDIO</code>):</strong> Used only while you actively tap the mic or hold the floating Hush bubble to speak a command. Audio is transcribed locally in memory and immediately discarded — never saved or transmitted.</li>
+      <li><strong>Notification Access (<code>NotificationListenerService</code>):</strong> Used only to display your active notifications when you type <code>n</code> and to show running media/timers on the Terminal Home header. Held in memory only; never stored on disk or sent off-device.</li>
+      <li><strong>Appear on Top (<code>SYSTEM_ALERT_WINDOW</code>):</strong> Used solely to draw the optional floating Hush bubble over other apps so you can tap to return Home or hold-and-speak a command. Can be disabled anytime with <code>hush off</code>.</li>
+      <li><strong>Contacts (<code>READ_CONTACTS</code>):</strong> Used only when you explicitly type or say a contact name to place a call, draft an SMS, or open a WhatsApp chat. Contacts are queried locally on-device and never stored or uploaded.</li>
+      <li><strong>Modify System Settings &amp; Do Not Disturb (<code>WRITE_SETTINGS</code>, <code>ACCESS_NOTIFICATION_POLICY</code>):</strong> Used only when you explicitly adjust screen brightness, rotation, timeout, ringer mode, or Focus (DND).</li>
+      <li><strong>Photos / Media (<code>READ_MEDIA_IMAGES</code> / <code>READ_MEDIA_VIDEO</code>):</strong> Used only if you run local photo count or file search commands on your device.</li>
+    </ul>
+
+    <h2>4. Google Play Billing (Network Access)</h2>
+    <p>HushAssist includes a 10-day free trial followed by an optional one-time Pro unlock (<code>hushassist_pro_unlock</code>) processed entirely by <strong>Google Play Billing</strong>. The <code>INTERNET</code> permission is used exclusively by Google Play Billing to verify and restore your purchase. ZeroCloud Labs does not receive your payment card details; Google processes payment information under the <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google Privacy Policy</a>.</p>
+
+    <h2>5. Data Storage &amp; Deletion</h2>
+    <p>Your preferences, shortcuts, quick notes, and recent commands are stored locally in Android's private app storage on your phone. Uninstalling HushAssist or clearing app data in Android Settings permanently deletes all local data immediately.</p>
+
+    <h2>6. Children's Privacy</h2>
+    <p>HushAssist is a general-audience Android launcher and is not directed at children under 13. We do not knowingly collect personal information from anyone.</p>
+
+    <h2>7. Changes to This Policy</h2>
+    <p>If we ever update this Privacy Policy, we will post the revised version at this URL and update the effective date above.</p>
+
+    <h2>8. Contact Us</h2>
+    <p>Questions or requests? Email <strong>ZeroCloud Labs</strong> at <a href="mailto:support.zerocloudlabs@gmail.com">support.zerocloudlabs@gmail.com</a>.</p>
+  </main>
+</body>
+</html>
